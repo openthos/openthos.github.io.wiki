@@ -1,4 +1,17 @@
 # 适配 Android N 多窗口特性的 5 个要诀
+
+
+
+
+
+英文原文：[5 tips for preparing for Multi-Window in Android N](https://medium.com/google-developers/5-tips-for-preparing-for-multi-window-in-android-n-7bed803dda64#.10txd86i0)
+
+作者：Ian Lake, Google Android 技术推广工程师
+
+翻译：Guokai Han
+
+#
+
 如果你看了[What’s New in Android N](http://v.youku.com/v_show/id_XMTQ5NjgzNDcyNA==.html)这个视频，你会无意中发现了[多窗口支持](http://developer.android.com/preview/features/multi-window.html?utm_campaign=adp_series_prepareformultiwindow_032316&utm_source=medium&utm_medium=blog)
 
 使用多窗口分屏功能，能够并排地同时看到两个应用。你可能非常兴奋，想知道这是如何做到的，于是立刻去查阅文档，看看是什么新 API 实现了这一独特功能。
